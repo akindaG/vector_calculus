@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.DS_Store
+/.idea/
+coverage/
+*.log
+npm-debug.log*
+package-lock.json

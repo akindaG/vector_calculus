@@ -1,0 +1,7 @@
+/* Minimal base styles; Tailwind is loaded via CDN in index.html */
+:root { --bg: #f8fafc }
+html,body,#root { height: 100%; }
+body { background-color: var(--bg); }
+
+/* Small helpers for demo */
+.font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', 'Segoe UI Mono', 'Helvetica Neue', monospace; }
